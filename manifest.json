@@ -1,0 +1,9 @@
+{
+  "id": "paper-push",
+  "name": "前沿学术论文推送",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "在 Obsidian 内检索、AI 筛选与浏览前沿学术论文推送（arXiv / 会议），支持去重库、有价值论文库与一键精读。",
+  "author": "Lin",
+  "isDesktopOnly": true
+}

@@ -1,0 +1,20 @@
+# Obsidian 本机运行时配置（含个人路径/端口）
+data.json
+
+# 本地数据目录（含 API Key settings.json、数据库、缓存、任务快照、PDF、日志）
+data/
+
+# 首次启动自动创建的本地 Python 虚拟环境
+runtime/
+.venv/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS / 编辑器杂项
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
